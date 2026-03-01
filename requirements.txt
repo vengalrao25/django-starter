@@ -1,0 +1,5 @@
+# Django - the main framework
+Django>=5.0,<6.0
+
+# Optional: database driver if you use PostgreSQL later (SQLite works by default)
+# psycopg2-binary>=2.9.0
